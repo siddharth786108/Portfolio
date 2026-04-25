@@ -1,0 +1,318 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: black;
+    max-width: 1400px;
+    margin: 0 auto;
+    color: white; 
+}
+
+a {
+    text-decoration: none;
+}
+
+/* navbar start*/
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    height: 55px;
+    align-items: center;
+    padding-left: 44px;
+    padding-right: 50px;
+    box-shadow: 0 6px 1px rgba(236, 243, 19, 0.766);
+    background-color: rgb(34, 113, 159);
+}
+
+nav .left a {
+    color: white;
+    font-size: 28px;
+    margin-left: 9px;
+}
+
+nav .left span{
+    color:white;
+}
+
+nav .right a {
+    color: white;
+    margin: 5px;
+    font-size: 18px;
+}
+
+nav .right a:last-child {
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    padding: 7px;
+}
+
+/* Navbar End */
+
+/* Section 1 About me, Start */
+#aboutme {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 43px;
+    margin: 12px 10px;
+    align-items: center;
+    gap: 38px;
+}
+
+#aboutme .text h2 {
+    font-size: 36px;
+}
+
+#aboutme .text p {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+#aboutme .text .links a {
+    border: 1px solid black;
+    border-radius: 22px;
+    margin-right: 15px;
+    padding: 8px;
+    background-color: rgba(236, 243, 19, 0.766);
+    color: black;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+#aboutme .text .links a:hover {
+    transform: translateY(-6px);
+    background: white;
+}
+
+#aboutme .text .links {
+    margin-top: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 20px;
+}
+
+#aboutme .sidimage img {
+    border-radius: 40%;
+    border: solid 1px rgba(253, 252, 252, 0.507);
+    width: 350px;
+    margin-top: 25px;
+    box-shadow: 0 12px 12px rgba(245, 253, 3, 0.978);
+}
+
+/* Section 1 About me, End */
+
+/* Section 2 Skills, Start */
+
+.cell {
+    /* background: white; */
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.cell:hover {
+    transform: translateY(-6px);
+    /* background: pink; */
+}
+
+#skills h2 {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 16px;
+    margin-right: 85px;
+    margin-left: 60px;
+    font-size: 30px;
+}
+
+#skills .skillsummary {
+    padding: 0 49px;
+    margin-bottom: 23px;
+    font-size: 20px;
+}
+
+#skills .cells {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    border: 2px solid white;
+    border-radius: 25px;
+    height: 200px;
+    width: 600px;
+    margin-left: 379px;
+}
+
+#skills .cell img {
+    width: 40px;
+    height: 35px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+#skills .cell {
+    border: none;
+    margin: 5px;
+    padding: 5px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    background-color: white;
+    color: black;
+}
+
+/* Section 2 Skills, End */
+
+/* Section 3 work_experience, Start */
+#work_experience {
+    padding: 0 43px;
+    margin-top: 53px;
+    background-color: white;
+    color: black;
+    padding-bottom: 50px;
+    /* background-image: url(Images/Background1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center; */
+
+    /* box-shadow: 0 6px 1px rgba(236, 243, 19, 0.766); */
+}
+
+#work_experience h2{
+    text-align: center;
+    padding-top: 35px;
+    font-size: 30px;
+}
+
+/* #work_experience .Image {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+    font-size: 30px;
+    margin-top: 30px;
+    
+} */
+
+#work_experience .Image img {
+    border-radius: 20px;
+    margin-top: 18px;
+    object-fit: contain;
+    padding-right: 40px;
+}
+
+#work_experience .Infosys .technology_analyst {
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 26px;
+    font-size: 20px;
+    margin-top: -5px;
+    height: 580px;
+}
+
+#work_experience .Infosys .points {
+    margin-top: 18px;
+}
+
+#work_experience .Infosys .senior_systems_engineer {
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 26px;
+    font-size: 20px;
+    margin-top: -5px;
+    height: 580px;
+}
+
+#work_experience .Infosys .development{
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+#work_experience .Infosys .systems_engineer{
+    border: 1px solid black;
+    /* margin: 0px ; */
+    border-radius: 10px;
+    padding: 26px;
+    font-size: 20px;
+}
+
+/* Section 3 work_experience, End */
+
+/* section 4 Project, Start */
+
+
+
+/* section 4 Project, End */
+
+/* section 5 About_me, Start */
+#contact_me h2 {
+    text-align: left;
+    padding: 0 43px;
+    margin-top: 70px;
+}
+
+#contact_me .group {
+    display: flex;
+    margin-top: 20px;
+    padding: 0 43px;
+    gap: 3px;
+    padding-bottom: 100px;
+}
+
+#contact_me .text {
+    flex: 3px;
+    margin: 5px;
+}
+
+#contact_me form {
+    flex: 3px;
+    display: flex;
+    flex-direction: column;
+}
+
+#contact_me .group form label {
+    margin: 5px;
+}
+
+#contact_me .group form input,
+#contact_me .group form textarea {
+    border: 1px solid grey;
+    background-color: white;
+    padding: 5px;
+    margin: 5px;
+    resize: none;
+}
+
+#contact_me .group form button {
+    padding: 5px;
+    margin: 11px 5px;
+    background-color: lightskyblue;
+    color: black;
+    font-size: 14px;
+    border: none;
+    height: 35px;
+    cursor: pointer;
+    transition: .1s;
+}
+
+#contact_me .group form button:hover {
+    filter: brightness(.9);
+}
+
+/* section 4 About_me, End */
+
+/* section 5 footer, Start */
+#footer p {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* section 5 footer, End */
