@@ -12,7 +12,7 @@ body {
     background-color: black;
     max-width: 1400px;
     margin: 0 auto;
-    color: white; 
+    color: white;
 }
 
 a {
@@ -38,8 +38,8 @@ nav .left a {
     margin-left: 9px;
 }
 
-nav .left span{
-    color:white;
+nav .left span {
+    color: white;
 }
 
 nav .right a {
@@ -183,7 +183,7 @@ nav .right a:last-child {
     /* box-shadow: 0 6px 1px rgba(236, 243, 19, 0.766); */
 }
 
-#work_experience h2{
+#work_experience h2 {
     text-align: center;
     padding-top: 35px;
     font-size: 30px;
@@ -227,15 +227,15 @@ nav .right a:last-child {
     height: 580px;
 }
 
-#work_experience .Infosys .development{
+#work_experience .Infosys .development {
     display: flex;
     justify-content: center;
-    align-items: center;    
+    align-items: center;
     gap: 10px;
     margin-bottom: 10px;
 }
 
-#work_experience .Infosys .systems_engineer{
+#work_experience .Infosys .systems_engineer {
     border: 1px solid black;
     /* margin: 0px ; */
     border-radius: 10px;
@@ -316,4 +316,3 @@ nav .right a:last-child {
 }
 
 /* section 5 footer, End */
-/* Hiiiii */
